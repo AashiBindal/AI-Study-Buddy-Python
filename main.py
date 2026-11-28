@@ -1,4 +1,20 @@
 #  AI-Study-Buddy-Python
+import datetime
+import time 
+
+name = input('welcome ! enter your name .. ')
+presentTime = datetime.datetime.now().hour
+
+if 4 <= presentTime <= 11 :
+    print("good morning , " ,name ,"!")
+elif 12 <= presentTime <= 17 :
+    print("good afternoon , " ,name ,"!")
+elif 18 <= presentTime <= 20 :
+    print("good evening , " ,name, "!")
+else :
+    print("its to late bro , lets sleep")
+  
+
 
 print(" WELCOME TO YOUR CHATBOT !! ")
 print("You can ask me basic question , Type 'bye' to exit from the bot ")
